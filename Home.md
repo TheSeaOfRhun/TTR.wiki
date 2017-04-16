@@ -1,1 +1,1 @@
-Welcome to the TTR wiki!
+Welcome to the TTR wiki! Look to your right -->
