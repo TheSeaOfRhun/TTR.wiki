@@ -118,6 +118,8 @@ public class TMPL extends WeightingModel {
 
 Extra parentheses is used in the expression for `w` in `score()` so that it visually resembles the expression for `w` shown in the previous section.
 
+NOTE: A new class implementing a document distance algorithm should be placed in  [TTR/src/core/org/terrier/matching/models/](https://github.com/TheSeaOfRhun/TTR/tree/master/src/core/org/terrier/matching/models) and compiled by running `ant` from the the top level directory [TTR](https://github.com/TheSeaOfRhun/TTR).
+
 ***
 ### COMPUTATION OF THE dtb.nnn ALGORITHM
 
